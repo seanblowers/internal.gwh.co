@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Slack Use Policy — GWH</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <img
+        class="logo"
+        src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+        alt="Global Workspace Holdings, LLC">
+      <p class="tagline">Policy</p>
+    </header>
+
+    <a class="back-link" href="./">&larr; Policies</a>
+
+    <article class="policy" id="policy-document">
+      <div class="print-only print-header">
+        <img src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+             alt="Global Workspace Holdings, LLC">
+        <span class="print-generated" id="pdf-generated"></span>
+      </div>
+
+      <header class="policy-header">
+        <h1>Slack Use Policy</h1>
+        <dl class="policy-meta">
+          <dt>Issuer</dt><dd>Global Workspace Holdings, LLC</dd>
+          <dt>Effective Date</dt><dd>April 25, 2026</dd>
+          <dt>Applies To</dt><dd>All employees and contractors with Slack access across the GWH portfolio</dd>
+          <dt>Owner</dt><dd>GWH IT &amp; GWH HR</dd>
+        </dl>
+      </header>
+
+      <h2>Purpose</h2>
+      <p>Slack supports fast, organized communication across the GWH portfolio — project coordination, member services, facility operations, scheduling, file sharing, and team collaboration. This policy outlines expectations so every team can work smoothly and respectfully.</p>
+
+      <h2>Professional Conduct</h2>
+      <ul>
+        <li>Treat every channel, message, and interaction with respect and professionalism.</li>
+        <li>Use clear, concise language. Avoid sarcasm that might be misunderstood.</li>
+        <li>Keep disagreements constructive, and move sensitive conversations to direct messages or a quick call.</li>
+      </ul>
+
+      <h2>Appropriate Use</h2>
+      <ul>
+        <li>Use Slack for project coordination, member services, facility operations, event planning, scheduling, and team collaboration across GWH brands.</li>
+        <li>Keep communication relevant to GWH work — coworking operations, member experience, events, facilities, brand and marketing, finance, and HR.</li>
+        <li>Share files only when they add value and are safe to open.</li>
+        <li>Personal chats should be limited, and kept to appropriate channels.</li>
+      </ul>
+
+      <h2>Channels and Organization</h2>
+      <ul>
+        <li>Post in the correct channel so information stays organized.</li>
+        <li>Keep channels focused on their topics.</li>
+        <li>Use threads to respond to messages so channels stay readable.</li>
+        <li>Avoid tagging everyone unless something is urgent and affects the whole team.</li>
+      </ul>
+
+      <h2>Availability and Expectations</h2>
+      <ul>
+        <li>Reply within a reasonable timeframe based on workload and urgency.</li>
+        <li>Set your status when you are in a meeting, with a member, giving a tour, traveling, or otherwise unavailable.</li>
+        <li>Manage notifications so you can stay focused without missing important updates.</li>
+      </ul>
+
+      <h2>File Sharing and Media</h2>
+      <ul>
+        <li>Only upload files that are needed for the team.</li>
+        <li>Respect member and client confidentiality at all times.</li>
+        <li>Use descriptive file names so documents, images, and assets can be found easily.</li>
+      </ul>
+
+      <h2>Security and Privacy</h2>
+      <ul>
+        <li>Do not share member information, contracts, invoices, or financial data in public channels.</li>
+        <li>Never share login credentials for software, cloud storage, or accounts.</li>
+        <li>Report suspicious links or messages immediately to GWH IT.</li>
+      </ul>
+
+      <h2>Etiquette and Behavior</h2>
+      <ul>
+        <li>Keep conversations professional, friendly, and helpful.</li>
+        <li>Avoid excessive emojis, GIFs, or reactions in work-focused channels.</li>
+        <li>Use humor appropriately, and never at someone else's expense.</li>
+        <li>If you need extended or sensitive discussions, consider switching to a call.</li>
+      </ul>
+
+      <h2>Policy Violations</h2>
+      <ul>
+        <li>Repeated misuse of Slack may lead to restricted access or further action.</li>
+        <li>If you see a concern, report it privately to GWH HR or your manager.</li>
+      </ul>
+
+      <h2>Final Notes</h2>
+      <p>This policy helps maintain clarity, protects members and clients, and supports smooth operations across the GWH portfolio. Everyone is expected to follow it so the entire team can collaborate effectively.</p>
+
+      <div class="print-only print-footer" id="pdf-footer">
+        <span id="pdf-footer-text"></span>
+      </div>
+    </article>
+
+    <div class="export-bar">
+      <button class="export-btn" id="export-pdf" type="button">Export to PDF</button>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; Global Workspace Holdings, LLC</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('export-pdf');
+      const generatedEl = document.getElementById('pdf-generated');
+      const footerTextEl = document.getElementById('pdf-footer-text');
+
+      const generated = new Date().toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      generatedEl.textContent = 'Generated: ' + generated;
+      footerTextEl.textContent =
+        'Global Workspace Holdings, LLC — Generated ' + generated;
+
+      btn.addEventListener('click', function () {
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>

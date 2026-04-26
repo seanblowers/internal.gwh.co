@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Email Format Standard — GWH</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <img
+        class="logo"
+        src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+        alt="Global Workspace Holdings, LLC">
+      <p class="tagline">Policy</p>
+    </header>
+
+    <a class="back-link" href="./">&larr; Policies</a>
+
+    <article class="policy" id="policy-document">
+      <div class="print-only print-header">
+        <img src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+             alt="Global Workspace Holdings, LLC">
+        <span class="print-generated" id="pdf-generated"></span>
+      </div>
+
+      <header class="policy-header">
+        <h1>Email Format Standard</h1>
+        <dl class="policy-meta">
+          <dt>Issuer</dt><dd>Global Workspace Holdings, LLC</dd>
+          <dt>Effective Date</dt><dd>April 25, 2026</dd>
+          <dt>Applies To</dt><dd>All employees and board members across the GWH portfolio</dd>
+          <dt>Owner</dt><dd>GWH IT</dd>
+        </dl>
+      </header>
+
+      <h2>1. Domain</h2>
+      <p>All GWH employee and board email is issued on the <strong>@gwh.co</strong> domain. No other domains are used for employee mail.</p>
+
+      <h2>2. Standard Format — Employees</h2>
+      <p>The standard address format for all employees is:</p>
+      <div class="callout"><strong>[first initial][middle initial][last name]@gwh.co</strong></div>
+      <table>
+        <thead><tr><th>Employee</th><th>Address</th></tr></thead>
+        <tbody>
+          <tr><td>Jane Quinn Doe</td><td>jqdoe@gwh.co</td></tr>
+          <tr><td>Liam C. McGhee</td><td>lcmcghee@gwh.co</td></tr>
+          <tr><td>Cash Avery Covington</td><td>cacovington@gwh.co</td></tr>
+        </tbody>
+      </table>
+      <p>Employees without a middle name use first initial + last name (e.g., <strong>jdoe@gwh.co</strong>).</p>
+
+      <h2>3. Executive &amp; Board Format</h2>
+      <p>Executives and board members are issued a first-name address:</p>
+      <div class="callout"><strong>[first name]@gwh.co</strong></div>
+      <table>
+        <thead><tr><th>Role</th><th>Address</th></tr></thead>
+        <tbody>
+          <tr><td>Sean Blowers — Executive / Board</td><td>sean@gwh.co</td></tr>
+        </tbody>
+      </table>
+
+      <h2>4. Definition of Executive</h2>
+      <p>For the purposes of this policy, "executive" means <strong>President of a department and above</strong>. This includes:</p>
+      <ul>
+        <li>Presidents of GWH departments or operating brands</li>
+        <li>C-suite officers (CEO, COO, CFO, and equivalent)</li>
+        <li>GWH board members</li>
+      </ul>
+      <p>Roles below President — including Vice Presidents, Directors, Managers, and individual contributors — receive the standard employee format in §2.</p>
+
+      <h2>5. Issuance &amp; Changes</h2>
+      <p>GWH IT issues all email accounts. Format conflicts (e.g., two employees with the same initials and last name) and exceptions are resolved by GWH IT at the time of provisioning. Address changes following a role change to or from an executive position are handled by GWH IT, with the prior address forwarded for a transition period.</p>
+
+      <div class="print-only print-footer" id="pdf-footer">
+        <span id="pdf-footer-text"></span>
+      </div>
+    </article>
+
+    <div class="export-bar">
+      <button class="export-btn" id="export-pdf" type="button">Export to PDF</button>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; Global Workspace Holdings, LLC</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('export-pdf');
+      const generatedEl = document.getElementById('pdf-generated');
+      const footerTextEl = document.getElementById('pdf-footer-text');
+
+      const generated = new Date().toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      generatedEl.textContent = 'Generated: ' + generated;
+      footerTextEl.textContent =
+        'Global Workspace Holdings, LLC — Generated ' + generated;
+
+      btn.addEventListener('click', function () {
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>

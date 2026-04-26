@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Member Tour Policy — GWH</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <img
+        class="logo"
+        src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+        alt="Global Workspace Holdings, LLC">
+      <p class="tagline">Policy</p>
+    </header>
+
+    <a class="back-link" href="./">&larr; Policies</a>
+
+    <article class="policy" id="policy-document">
+      <div class="print-only print-header">
+        <img src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+             alt="Global Workspace Holdings, LLC">
+        <span class="print-generated" id="pdf-generated"></span>
+      </div>
+
+      <header class="policy-header">
+        <h1>Member Tour Policy</h1>
+        <dl class="policy-meta">
+          <dt>Issuer</dt><dd>Global Workspace Holdings, LLC</dd>
+          <dt>Effective Date</dt><dd>April 25, 2026</dd>
+          <dt>Applies To</dt><dd>All staff at GWH coworking locations</dd>
+          <dt>Owner</dt><dd>GWH Operations</dd>
+        </dl>
+      </header>
+
+      <h2>1. Who Can Give Tours</h2>
+      <p>Any GWH employee who regularly interacts with the community can give a tour to a prospective member. There is no certification, no scheduled "tour staff," and no requirement to hand off to a specific person.</p>
+      <p>If you talk to members on a normal day — front desk, community, sales, ops, leadership, anyone embedded in the space — you're cleared to walk a guest through the space.</p>
+
+      <h2>2. What a Tour Should Cover</h2>
+      <p>Use your judgment. Show the parts of the space that matter to the person in front of you. A typical tour includes:</p>
+      <ul>
+        <li>The main work areas, common spaces, and any amenities relevant to their work style.</li>
+        <li>Meeting rooms, phone booths, and shared infrastructure they would use.</li>
+        <li>How membership works at a high level — plan types, what's included, how to join.</li>
+      </ul>
+
+      <h2>3. If You Don't Know Something</h2>
+      <p>It's fine to say "I don't know — let me find out and follow up." Don't make up pricing, plan rules, or commitments. Get the visitor's contact info, hand them off to someone who knows, and close the loop.</p>
+
+      <h2>4. Common Sense</h2>
+      <ul>
+        <li>Don't walk a stranger past private offices, phone calls, or anyone clearly trying to focus.</li>
+        <li>Don't share member names, accounts, or any private information during a tour.</li>
+        <li>If something feels off about a visitor, trust your instinct and end the tour politely.</li>
+      </ul>
+
+      <div class="print-only print-footer" id="pdf-footer">
+        <span id="pdf-footer-text"></span>
+      </div>
+    </article>
+
+    <div class="export-bar">
+      <button class="export-btn" id="export-pdf" type="button">Export to PDF</button>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; Global Workspace Holdings, LLC</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('export-pdf');
+      const generatedEl = document.getElementById('pdf-generated');
+      const footerTextEl = document.getElementById('pdf-footer-text');
+
+      const generated = new Date().toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      generatedEl.textContent = 'Generated: ' + generated;
+      footerTextEl.textContent =
+        'Global Workspace Holdings, LLC — Generated ' + generated;
+
+      btn.addEventListener('click', function () {
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>

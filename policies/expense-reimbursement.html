@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Expense Reimbursement Policy — GWH</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <img
+        class="logo"
+        src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+        alt="Global Workspace Holdings, LLC">
+      <p class="tagline">Policy</p>
+    </header>
+
+    <a class="back-link" href="./">&larr; Policies</a>
+
+    <article class="policy" id="policy-document">
+      <div class="print-only print-header">
+        <img src="../master_Global Workspace Holings wordmark with icon,black-11.png"
+             alt="Global Workspace Holdings, LLC">
+        <span class="print-generated" id="pdf-generated"></span>
+      </div>
+
+      <header class="policy-header">
+        <h1>Expense Reimbursement Policy</h1>
+        <dl class="policy-meta">
+          <dt>Issuer</dt><dd>Global Workspace Holdings, LLC</dd>
+          <dt>Effective Date</dt><dd>April 25, 2026</dd>
+          <dt>Applies To</dt><dd>All employees and contractors across the GWH portfolio</dd>
+          <dt>Owner</dt><dd>GWH Finance</dd>
+        </dl>
+      </header>
+
+      <h2>1. The Rule</h2>
+      <div class="callout"><strong>GWH does not reimburse out-of-pocket expenses.</strong> No exceptions.</div>
+      <p>If you pay for something with personal funds, you will not be reimbursed. Plan ahead and use a company card.</p>
+
+      <h2>2. How to Pay for Work Expenses</h2>
+      <p>Before making any purchase on behalf of GWH:</p>
+      <ul>
+        <li><strong>Request a company card</strong> from GWH Finance for ongoing or recurring needs.</li>
+        <li><strong>Borrow a card</strong> from someone on your team who already has one for a one-off purchase.</li>
+      </ul>
+      <p>If you don't have access to a card and need to make a purchase, stop and ask first. Don't pay out of pocket and assume it will be sorted out later — it won't.</p>
+
+      <h2>3. What This Covers</h2>
+      <p>This policy applies to all work-related spending — supplies, software, travel, meals, member-facing purchases, and anything else done on GWH's behalf. There is no per-item threshold or carve-out.</p>
+
+      <h2>4. Why</h2>
+      <p>Card-only spending keeps bookkeeping clean, prevents surprise expense reports, and ensures every charge is visible in real time. It also protects employees from carrying business expenses on personal cards.</p>
+
+      <div class="print-only print-footer" id="pdf-footer">
+        <span id="pdf-footer-text"></span>
+      </div>
+    </article>
+
+    <div class="export-bar">
+      <button class="export-btn" id="export-pdf" type="button">Export to PDF</button>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; Global Workspace Holdings, LLC</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('export-pdf');
+      const generatedEl = document.getElementById('pdf-generated');
+      const footerTextEl = document.getElementById('pdf-footer-text');
+
+      const generated = new Date().toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric'
+      });
+      generatedEl.textContent = 'Generated: ' + generated;
+      footerTextEl.textContent =
+        'Global Workspace Holdings, LLC — Generated ' + generated;
+
+      btn.addEventListener('click', function () {
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>
